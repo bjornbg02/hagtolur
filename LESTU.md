@@ -7,5 +7,5 @@
 - `.github/workflows/uppfaera.yml` keyrir söfnunina á hverjum degi kl. 6:15 (UTC).
 - Niðurstaðan er `docs/hagtolur.json`, sem GitHub Pages birtir. Slóðin á hana fer í `DATA_URL` í `src/sparnadur/hagtolur.html`.
 
-Ef einhver uppspretta svarar ekki standa tölurnar frá deginum áður og skráð er í `err` hvað náðist ekki.
-Ef fimm eða fleiri uppsprettur bregðast merkir GitHub keyrsluna sem misheppnaða og sendir tölvupóst.
+Uppspretta sem svarar ekki er reynd þrisvar í viðbót (eftir 10, 30 og 60 sekúndur). Svari hún enn ekki standa tölurnar frá deginum áður og skráð er í `err` hvað náðist ekki.
+Ef fimm eða fleiri uppsprettur bregðast merkir GitHub keyrsluna sem misheppnaða og sendir tölvupóst. Það sem náðist er samt vistað, en `asOf` stendur óbreytt.
